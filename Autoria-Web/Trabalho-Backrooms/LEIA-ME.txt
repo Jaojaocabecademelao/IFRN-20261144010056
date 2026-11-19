@@ -1,0 +1,17 @@
+TRABALHO BACKROOMS — VERSÃO SEM VITE E SEM TYPESCRIPT
+
+Como abrir:
+1. Extraia a pasta do arquivo ZIP.
+2. Abra o arquivo index.html em um navegador (Chrome, Firefox, Edge etc.).
+3. Não é necessário instalar Node.js, npm, Vite ou TypeScript.
+
+Alterações:
+- TypeScript/indexscript.ts foi convertido para JavaScript em JavaScript/indexscript.js.
+- O HTML agora carrega o CSS e o JavaScript diretamente.
+- Foram removidos package.json, package-lock.json, tsconfig.json, vite-env.d.ts
+  e os arquivos de entrada usados pelo Vite.
+
+Observação:
+O HTML original referencia ./video/The_Backrooms_(level_0).mp4, mas esse vídeo
+não estava incluído no ZIP recebido. Para exibir o fundo em vídeo, coloque o
+arquivo nesse caminho ou ajuste o caminho da tag <source> no index.html.

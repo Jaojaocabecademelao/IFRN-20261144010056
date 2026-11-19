@@ -1,6 +1,6 @@
 // Código para a página web das Backrooms | Introdução.
 
-function delay(ms: number) {
+function delay(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
 }
 
