@@ -15,3 +15,21 @@
 .level_0_section {
     background-color: rgb(43, 40, 16);
 }
+
+.navegacao {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+    background: #fff;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+#cabecalho_index {
+    width: 100%;
+}
+
+#cabecalho_index nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
