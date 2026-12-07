@@ -1,91 +1,76 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-	<head>
-		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width">
-		<meta name="text-scale" content="scale">
-		<title>Introdução | Backrooms</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Research Institute</title>
+    <link rel="stylesheet" href="CSS/index.css">
+    <script src="JavaScript/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>ASYNC Research Institute</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="paginas/sobre_nos.html">Sobre a Async</a>
+        </nav>
+    </header>
 
-		<link rel="stylesheet" href="./CSS/index.css">
-		<script src="./JavaScript/main.js" defer></script>
+    <main>
+        <section>
+            <h2>Pesquisa e desenvolvimento</h2>
+            <p>A Async Research Institute trabalha com pesquisas sobre novas tecnologias,
+            armazenamento e estudos de espaço. Nosso objetivo é desenvolver soluções
+            para problemas que ainda não possuem respostas convencionais.</p>
+            <video controls width="100%" poster="assets/simbolo-async.png">
+                <source src="video/The_Backrooms_(level_0).mp4" type="video/mp4">
+                Seu navegador não consegue reproduzir este vídeo.
+            </video>
+            <p><small>Imagem de arquivo — setor de pesquisa KV31.</small></p>
+        </section>
 
-		<meta property="og:title" content="Backrooms">
-		<meta name="description" content="O The Backrooms é um conceito de terror e lenda urbana digital (creepypasta) originado em maio de 2019 em um fórum do 4chan.">
-		<meta property="og:description" content="O The Backrooms é um conceito de terror e lenda urbana digital (creepypasta) originado em maio de 2019 em um fórum do 4chan.">
+        <section>
+            <h2>Áreas de pesquisa</h2>
+            <h3>Infraestrutura</h3>
+            <p>Estudos sobre novas formas de armazenamento e aproveitamento de espaço.</p>
+            <h3>Engenharia</h3>
+            <p>Desenvolvimento de equipamentos e testes com campos magnéticos.</p>
+            <h3>Exploração</h3>
+            <p>Observação e registro de ambientes encontrados durante os experimentos.</p>
+        </section>
 
-		<link rel="icon" type="image/svg+xml" href="https://example.com/favicon.svg">
+        <section>
+            <h2>Comunicado</h2>
+            <p>O programa KV31 continua em fase de análise. Alguns documentos permanecem
+            disponíveis apenas para funcionários autorizados.</p>
+            <div class="info">
+                Referência do sexto ensaio: <b>17/10/1989</b>.
+            </div>
+        </section>
 
-		<meta property="og:image" content="https://example.com/embed-image.webp">
-		<meta property="og:image:alt" content="Lugar vazio, luzes flourescentes, cheio de salas e corredores">
-		<meta property="og:image:type" content="image/webp">
-		<meta property="og:image:width" content="1200">
-		<meta property="og:image:height" content="630">
+        <section>
+            <h2>Contato</h2>
+            <p>Async Research Institute — San José, Califórnia.</p>
+            <p>Para dúvidas sobre pesquisas públicas, entre em contato com o setor administrativo.</p>
+        </section>
 
-		<link rel="canonical" href="https://example.com/page">
-		<meta property="og:url" content="https://example.com/page">
+        <section>
+            <button onclick="mostrarTerminal()">Status do sistema</button>
+            <div class="terminal" id="terminal">
+                <p>ASYNC INTERNAL SYSTEM</p>
+                <p id="resposta">Digite HELP para ver os comandos.</p>
+                <form onsubmit="executarComando(event)">
+                    <label>ASYNC&gt; </label>
+                    <input type="text" id="comando" autocomplete="off">
+                    <button type="submit">Enviar</button>
+                </form>
+                <div id="arquivos"></div>
+            </div>
+        </section>
+    </main>
 
-		<meta property="og:site_name" content="Backrooms">
-
-		<meta name="author" content="Yuri Camilo; João Victor">
-
-		<meta name="color-scheme" content="light dark">
-		<meta name="theme-color" content="red" media="(prefers-color-scheme: light)">
-		<meta name="theme-color" content="green" media="(prefers-color-scheme: dark)">
-
-		<link rel="alternate" type="application/rss+xml" title="RSS feed of posts on Backrooms." href="/posts/feed.xml">
-		<link rel="alternate" type="application/feed+json" title="JSON feed of posts on Backrooms." href="/posts/feed.json">
-
-		<link rel="search" type="application/opensearchdescription+xml" title="Website Search" href="https://example.com/opensearch.xml">
-		<link rel="manifest" href="/app.webmanifest">
-	</head>
-
-	<body>
-
-		<video id="background" loop autoplay muted playsinline>
-			<source src="./video/The_Backrooms_(level_0).mp4" type="video/mp4">
-		</video>
-
-		<header>
-			<nav>
-
-			</nav>
-		</header>
-		<main id="main">
-			<section class="navegacao">
-				<header id="cabecalho_index">
-					<nav>
-						<img src="./assets/Sem título.png" alt="Símbolo do instituto privado Async" width="60px">	
-				
-						<a class="navlinks" href="./paginas/sobre_nos.html">
-							Sobre Nós
-						</a>
-				
-						<a class="navlinks" href="./paginas/niveis/nivel_94.html">
-							Nível 94
-						</a>
-				
-						<a class="navlinks" href="./paginas/niveis/nivel_232.html">
-							Nível 232
-						</a>
-				
-						<a class="navlinks" href="./paginas/niveis/nivel_37.2.html">
-							Nível 37.2
-						</a>
-				
-						<a class="navlinks" href="./paginas/niveis/nivel_0.html">
-							Nível 0
-						</a>
-					</nav>
-				</header>
-			</section>
-		</main>
-	</body>
-	<footer id="footer">
-		<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><p>© 2026 — Desenvolvido por Yuri e João Victor, estudantes do Instituto 
-			Federal do Rio Grande do Norte (IFRN), Campus Parnamirim, Curso Técnico Integrado 
-			em Informática, turma INFO 1M.</p>
-		<p>Todos os textos publicados nesta página são autorais e foram 
-			produzidos pelos integrantes do projeto.</p>
-		<p>Todos os direitos reservados.</p>
-	</footer>
+    <footer>
+        <p>Async Research Institute — Projeto escolar</p>
+    </footer>
+</body>
 </html>

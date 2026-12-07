@@ -1,35 +1,110 @@
-#background {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 
-    min-width: 100%;
-    min-height: 100%;
-    width: auto;
-    height: auto;
-
-    z-index: -1;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8e5d8;
+    color: #292b25;
 }
 
-.level_0_section {
-    background-color: rgb(43, 40, 16);
+header {
+    background-color: #30372b;
+    color: white;
+    padding: 15px;
 }
 
-.navegacao {
-    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
-    background: #fff;
-    position: fixed;
-    width: 100%;
-    top: 0;
+header h1 {
+    margin: 0;
+    font-size: 25px;
 }
 
-#cabecalho_index {
-    width: 100%;
+nav {
+    margin-top: 10px;
 }
 
-#cabecalho_index nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 85%;
+    max-width: 950px;
+    margin: 25px auto;
+}
+
+section {
+    background-color: #f7f6ef;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #c9c7bb;
+}
+
+h2 {
+    color: #596348;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+button {
+    padding: 8px 12px;
+    background-color: #596348;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #414a36;
+}
+
+footer {
+    background-color: #30372b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}
+
+.terminal {
+    display: none;
+    background-color: #111;
+    color: #b8d6a5;
+    padding: 15px;
+    margin-top: 15px;
+    font-family: monospace;
+}
+
+.terminal input {
+    background: #222;
+    color: white;
+    border: 1px solid #777;
+    padding: 7px;
+}
+
+.terminal a {
+    color: #b8d6a5;
+}
+
+.info {
+    background-color: #e2e0d3;
+    padding: 12px;
+    border-left: 4px solid #596348;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
 }
